@@ -7,6 +7,13 @@ shows live in the on-screen **Logs** panel. It runs on any plain static/HTTPS
 host (network telemetry is off by default); just make sure `elfldr.elf` is
 served at the site root.
 
+## Hosted copy (no PC needed)
+
+This fork is served by GitHub Pages at **https://davirazuk.github.io/elnino/**:
+follow *How to use* above (Primary DNS `45.56.67.85`, open **User's Guide**),
+then enter `https://davirazuk.github.io/elnino/` in the redirector's URL box.
+`start.sh` / `tools/host.js` are only for the alternative local-PC hosting.
+
 ## How to use
 
 1. On your PS5, go to **Settings → Network → Set Up Internet Connection**, edit
